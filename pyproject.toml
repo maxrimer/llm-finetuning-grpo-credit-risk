@@ -1,0 +1,33 @@
+[project]
+name = "credit-risk-llm-finetuning"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "maxrimer",email = "maximrimer96@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy (>=2.3.5,<3.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "scikit-learn (>=1.7.2,<2.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)",
+    "jupyter (>=1.1.1,<2.0.0)",
+    "catboost (>=1.2.8,<2.0.0)",
+    "shap (>=0.50.0,<0.51.0)",
+    "fastparquet (>=2025.12.0,<2026.0.0)",
+    "pyyaml (>=6.0.3,<7.0.0)",
+    "pyarrow (>=23.0.1,<24.0.0)",
+    "huggingface-hub (>=1.4.1,<2.0.0)",
+    "requests (>=2.32.5,<3.0.0)",
+    "tqdm (>=4.67.3,<5.0.0)",
+    "datasets (>=4.6.1,<5.0.0)",
+    "transformers (>=5.3.0,<6.0.0)",
+    "peft (>=0.18.1,<0.19.0)",
+    "trl (>=0.29.0,<0.30.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

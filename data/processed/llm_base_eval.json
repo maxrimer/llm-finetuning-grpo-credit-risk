@@ -1,0 +1,361 @@
+{
+  "n": 191,
+  "accuracy": 0.6596858638743456,
+  "format_rate": 1.0,
+  "parsed_rate": 1.0,
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "base_url": "http://127.0.0.1:8080",
+  "samples": [
+    {
+      "row_id": 514,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and the fact that he owns his housing, these are positive indicators. However, the absence of savings and checking accounts could be a concern.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 89,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, and specific purpose of repairs, the client seems to have a clear and urgent need. However, the lack of savings and checking account balance is concerning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 277,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and own housing, these factors generally indicate a good credit risk. However, the absence of savings and little checking account balance are concerning.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 725,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and savings, these factors generally indicate a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 647,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, and quite rich savings, this client appears to have a stable financial situation.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 141,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and moderate checking account, these factors suggest a manageable financial situation.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 742,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and owning a home, these factors generally indicate a good credit risk. However, the absence of savings and checking accounts could be a concern.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 142,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, and specific credit amount, the risk seems manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 506,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, own housing, and financial savings, these factors indicate a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 11,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings and checking account balance, and the purpose being business, there are risks involved.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 571,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and owning a home, these are positive indicators. However, the lack of savings and checking account, along with a specific credit purpose, might indicate financial strain.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 190,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and savings, these factors generally indicate a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 951,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings and checking account balance, and the purpose being business, this client may face challenges in meeting the loan obligations.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 192,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and purpose of credit, there are some positive factors.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 522,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and limited savings and checking accounts, there are concerns about long-term financial stability.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 64,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, and specific purpose, the risk seems manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 107,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and moderate savings, the risk is manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 30,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, own housing, rich savings, and moderate checking account, these factors generally indicate a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 664,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, stable housing situation, and rich checking account, these factors generally indicate a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 235,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's young age, own housing, and specific purpose for credit, the risk seems manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 562,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's young age, own housing, and rich checking account, these factors suggest a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 234,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client owns a home, has a stable job, and the loan amount is relatively small, the risk seems manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 896,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, rental housing, and little savings/checking, there are concerns about stability and long-term financial planning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 928,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and the fact that he owns his housing, these are positive indicators. However, the absence of savings and checking accounts could be a concern.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 671,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and purpose of credit, these factors suggest a manageable risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 28,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and moderate checking account, these factors suggest a manageable financial situation.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 430,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, limited savings, and absence of a checking account, the risk profile appears weak.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 711,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client has little savings and checking account, and the credit amount is relatively high for the duration, this may indicate financial strain.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 683,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and the fact that he has no savings or checking account, the risk profile seems concerning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 528,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, rental housing, and little savings/checking, there are concerns about stability and long-term financial planning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 934,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings and checking account balance, and the short duration, this client appears to have a higher risk of default.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 860,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, rich savings, and purpose of car, which is a common and stable expense, this client appears to have a good credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 463,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and purpose of credit, these factors suggest a manageable risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 221,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings, and only a small amount in checking, this client may struggle to meet the credit obligations.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 682,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and owning a home, these are positive indicators. However, the lack of savings and checking account, along with a specific credit purpose, might indicate financial strain.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 799,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job status, housing situation, and credit terms, the profile suggests a moderate risk but no significant red flags.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 829,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and moderate checking account, there are some positive factors. However, the absence of savings and the specific purpose of the credit for business could be risky.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 751,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings and checking account balance, and the purpose being a car which is a significant expense, this client appears to be at higher risk.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 83,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, stable housing situation, and the purpose of the loan, there are some risks but the profile suggests a manageable credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 691,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, moderate savings and checking accounts, and the purpose of repairs which is a common and usually manageable expense, this client appears to have a manageable risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 594,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and owning a home, these are positive indicators. However, the absence of savings and only a small amount in the checking account are concerning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 337,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings, and only little checking account balance, the client might struggle to meet financial obligations.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 537,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and moderate checking account, these factors suggest a manageable financial situation.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 435,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, moderate savings, and own housing, the client shows stability but lacks a savings buffer.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 414,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, housing status, and the purpose of the loan, there are some risks but the overall profile suggests manageable credit risk.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 355,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings, and moderate checking account, the client might face challenges in maintaining the credit amount for the duration.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 395,
+      "gold": "good",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's moderate savings, stable job, and the purpose being education, which is generally a good reason, the risk seems manageable.</thinking>\n<answer>good</answer>"
+    },
+    {
+      "row_id": 336,
+      "gold": "good",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, lack of savings, and moderate checking account, there are concerns about long-term financial stability.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 631,
+      "gold": "bad",
+      "pred": "bad",
+      "format_ok": true,
+      "text": "<thinking>Considering the client's age, job stability, and own housing, the risk is manageable. However, the lack of savings and checking account balance is concerning.</thinking>\n<answer>bad</answer>"
+    },
+    {
+      "row_id": 35,
+      "gold": "bad",
+      "pred": "good",
+      "format_ok": true,
+      "text": "<thinking>Considering the young age, own housing, and moderate savings, the client shows stability.</thinking>\n<answer>good</answer>"
+    }
+  ]
+}
